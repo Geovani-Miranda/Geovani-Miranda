@@ -20,7 +20,7 @@ profissional na área, então tudo o que está aqui vem de projetos da faculdade
 e de estudo por conta própria. Quero entrar em um time onde eu possa
 contribuir e aprender com código de verdade.
 
-## Nível atual (sem enfeite)
+## Nível atual
 
 | Tecnologia | Nível |<br>
 | Python - [Faço exercícios e projetos pequenos / Já construí X] |<br>
